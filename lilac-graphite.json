@@ -1,0 +1,89 @@
+{
+  "metadata": {
+    "id": "lilac-graphite",
+    "name": "Lilac Graphite",
+    "variant": "dark"
+  },
+  "colors": {
+    "primary": {
+      "base": "#c5aff5",
+      "foreground": "#211831",
+      "hover": "#d2c0fa",
+      "active": "#b79de9"
+    },
+    "surface": {
+      "background": "#1b1b20",
+      "foreground": "#efedf4",
+      "muted": "#151519",
+      "mutedForeground": "#a7a4b0",
+      "elevated": "#24242b",
+      "edge": "#ffffff1a"
+    },
+    "interactive": {
+      "border": "#36353e",
+      "focusRing": "#c5aff5",
+      "selection": "#423653",
+      "selectionForeground": "#f2eafb"
+    },
+    "status": {
+      "error": "#f38c97",
+      "warning": "#ebbf7c",
+      "success": "#8bd5ac",
+      "info": "#8bbcf7"
+    },
+    "syntax": {
+      "base": {
+        "background": "#10111b",
+        "comment": "#565f89",
+        "keyword": "#bb9af7",
+        "string": "#a8fc1c",
+        "number": "#ff9e64",
+        "function": "#7aa2f7",
+        "variable": "#f9faff",
+        "type": "#fdd8a5",
+        "operator": "#a3abd2"
+      },
+      "tokens": {
+        "variableProperty": "#7dcfff",
+        "parameter": "#f9faff",
+        "boolean": "#ff9e64",
+        "punctuation": "#a3abd2",
+        "stringEscape": "#ff9e64",
+        "keywordImport": "#bb9af7",
+        "tag": "#a8fc1c",
+        "regex": "#c4cefb"
+      },
+      "highlights": {
+        "diffAdded": "#5beaff",
+        "diffAddedBackground": "#001215",
+        "diffRemoved": "#fec3be",
+        "diffRemovedBackground": "#240103",
+        "diffModified": "#fdd8a5",
+        "diffModifiedBackground": "#fdd8a529",
+        "lineNumber": "#a3abd2",
+        "lineNumberActive": "#f9faff"
+      }
+    }
+  },
+  "corners": 1.2,
+  "parts": {
+    "userMessage": {
+      "background": "#312a3e"
+    },
+    "composer": {
+      "background": "#24242b",
+      "focusBorderColor": "#ad96df",
+      "shadow": {
+        "color": "#00000038",
+        "x": 0,
+        "y": 5,
+        "blur": 18,
+        "spread": 0
+      }
+    },
+    "sessionRow": {
+      "selectedBackground": "#352d44",
+      "selectedForeground": "#e9dcff"
+    }
+  }
+}
